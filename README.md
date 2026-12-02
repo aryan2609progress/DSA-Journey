@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/aryan2609progress/DSA-Journey/tree/master/0088-merge-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0137-single-number-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0137-single-number-ii) |
@@ -718,6 +719,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/aryan2609progress/DSA-Journey/tree/master/0053-maximum-subarray) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/aryan2609progress/DSA-Journey/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/aryan2609progress/DSA-Journey/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aryan2609progress/DSA-Journey/tree/master/0215-kth-largest-element-in-an-array) |
@@ -1150,6 +1152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0101-symmetric-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/aryan2609progress/DSA-Journey/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aryan2609progress/DSA-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aryan2609progress/DSA-Journey/tree/master/0144-binary-tree-preorder-traversal) |
@@ -1185,6 +1188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0101-symmetric-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/aryan2609progress/DSA-Journey/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aryan2609progress/DSA-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aryan2609progress/DSA-Journey/tree/master/0144-binary-tree-preorder-traversal) |
@@ -1221,6 +1225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/aryan2609progress/DSA-Journey/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aryan2609progress/DSA-Journey/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Indexed Tree

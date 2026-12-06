@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/aryan2609progress/DSA-Journey/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/aryan2609progress/DSA-Journey/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/aryan2609progress/DSA-Journey/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/aryan2609progress/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/aryan2609progress/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/aryan2609progress/DSA-Journey/tree/master/0054-spiral-matrix) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/aryan2609progress/DSA-Journey/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aryan2609progress/DSA-Journey/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/aryan2609progress/DSA-Journey/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/aryan2609progress/DSA-Journey/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/aryan2609progress/DSA-Journey/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/aryan2609progress/DSA-Journey/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/aryan2609progress/DSA-Journey/tree/master/0070-climbing-stairs) |
@@ -1008,6 +1010,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aryan2609progress/DSA-Journey/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/aryan2609progress/DSA-Journey/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/aryan2609progress/DSA-Journey/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0240-search-a-2d-matrix-ii) |

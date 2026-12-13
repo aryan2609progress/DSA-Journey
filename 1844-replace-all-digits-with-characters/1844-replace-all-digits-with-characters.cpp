@@ -1,16 +1,18 @@
 class Solution {
 public:
     string replaceDigits(string s) {
-       string ans = "";
-       for(int i=0;i<s.length();i++){
-        if(isalpha(s[i]))
-            ans+=s[i];
-        else{
-            int dig = s[i] - '0';
-            ans+=s[i-1]+dig;
+        char freq[10];
 
+        for(int i = 0; i < 10; i++) {
+            freq[i] = 'a' + i;
         }
-       } 
-       return ans;
+
+        for(int i = 1; i < s.size(); i += 2) {
+            int num = s[i] - '0';
+            freq[num] = s[i-1] + num;
+            s[i] = freq[num];
+        }
+
+        return s;
     }
 };

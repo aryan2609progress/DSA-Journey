@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/aryan2609progress/DSA-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/aryan2609progress/DSA-Journey/tree/master/0633-sum-of-square-numbers) |
 | [0640-solve-the-equation](https://github.com/aryan2609progress/DSA-Journey/tree/master/0640-solve-the-equation) |
+| [0672-bulb-switcher-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/aryan2609progress/DSA-Journey/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/aryan2609progress/DSA-Journey/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/aryan2609progress/DSA-Journey/tree/master/0836-rectangle-overlap) |
@@ -460,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/aryan2609progress/DSA-Journey/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/aryan2609progress/DSA-Journey/tree/master/0389-find-the-difference) |
 | [0476-number-complement](https://github.com/aryan2609progress/DSA-Journey/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aryan2609progress/DSA-Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/aryan2609progress/DSA-Journey/tree/master/1486-xor-operation-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/aryan2609progress/DSA-Journey/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -1227,6 +1229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aryan2609progress/DSA-Journey/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0404-sum-of-left-leaves](https://github.com/aryan2609progress/DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/aryan2609progress/DSA-Journey/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/aryan2609progress/DSA-Journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/aryan2609progress/DSA-Journey/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
@@ -1269,6 +1272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/aryan2609progress/DSA-Journey/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/aryan2609progress/DSA-Journey/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/aryan2609progress/DSA-Journey/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/aryan2609progress/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/aryan2609progress/DSA-Journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/aryan2609progress/DSA-Journey/tree/master/1267-count-servers-that-communicate) |
 ## Binary Search Tree
